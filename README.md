@@ -1,73 +1,46 @@
-# Welcome to your Lovable project
+# AI Margin Mind
+## Architecture Economics for AI Systems
 
-## Project info
+**Creator:** [Afshar Sanam](https://github.com/afshar5a)  
+**Research initiative:** Afshar Sanam AI Lab
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+AI Margin Mind contains an AI-assisted web prototype for Afshar Sanam AI Lab's research into the relationship between AI system architecture and economic viability. It explores the effects of model selection, retrieval depth, token usage, orchestration overhead and caching on unit economics, break-even thresholds and margin resilience.
 
-## How can I edit this code?
+## Research Framework
 
-There are several ways of editing your application.
+### Architecture → Cost Map
 
-**Use Lovable**
+Map architectural decisions, including model choice, tokens, retrieval, orchestration and caching, to their economic footprint.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+### Margin Resilience
 
-Changes made via Lovable will be committed automatically to this repo.
+Explore how margins respond to shifts in usage, request complexity and retrieval depth.
 
-**Use your preferred IDE**
+### Optimization Levers
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Examine architecture trade-offs within cost ceilings, latency bounds, quality requirements and other system constraints.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Research Tracks
 
-Follow these steps:
+- AI Systems Economics
+- Economic Signal Research
+- Optimization & Structural Modeling
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## Repository Context
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+This prototype shares the research website and framework represented in [as-ai-lab](https://github.com/afshar5a/as-ai-lab). The research framing, concepts and design direction are attributed to Afshar Sanam. Implementation used AI-assisted development tooling, including Lovable.
 
-# Step 3: Install the necessary dependencies.
-npm i
+## Tech Stack
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+React · TypeScript · Vite · Tailwind CSS · shadcn/ui
+
+## Local Development
+
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Independence
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Developed as independent research and experimentation, without confidential or proprietary employer information.
